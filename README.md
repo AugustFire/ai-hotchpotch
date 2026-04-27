@@ -13,3 +13,6 @@
 | 20260427 | everything-claude-code          | 168k  | The agent harness performance optimization system                         | [GitHub](https://github.com/affaan-m/everything-claude-code) |
 | 20260427 | Claude-Code-x-OpenClaw-Guide-Zh | 3.5k  | Claude-Code-x-OpenClaw-Guide-Zh                                           | [GitHub](https://github.com/KimYx0207/Claude-Code-x-OpenClaw-Guide-Zh) |
 | 20260427 | cc-switch                       | 51.8k | A cross-platform desktop All-in-One assistant tool                        | [GitHub](https://github.com/farion1231/cc-switch) |
+| 20260427 | superpowers                     | 169k  | An agentic skills framework & software development methodology that works | [GitHub](https://github.com/obra/superpowers) |
+| 20260427 | spec-kit                        | 91.1k | olkit to help you get started with Spec-Driven Development                | [GitHub](https://github.com/github/spec-kit) |
+| 20260427 | claw-code                       | 189k  | The repo is finally unlocked. enjoy the party!                            | [GitHub](https://github.com/ultraworkers/claw-code) |
