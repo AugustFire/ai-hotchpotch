@@ -16,3 +16,4 @@
 | 20260427 | superpowers                     | 169k  | An agentic skills framework & software development methodology that works | [GitHub](https://github.com/obra/superpowers) |
 | 20260427 | spec-kit                        | 91.1k | olkit to help you get started with Spec-Driven Development                | [GitHub](https://github.com/github/spec-kit) |
 | 20260427 | claw-code                       | 189k  | The repo is finally unlocked. enjoy the party!                            | [GitHub](https://github.com/ultraworkers/claw-code) |
+| 20260427 | OpenSpec                        | 46.3k | Spec-driven development (SDD) for AI coding assistants.                   | [GitHub](https://github.com/Fission-AI/OpenSpec) |
