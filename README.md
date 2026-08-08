@@ -18,3 +18,4 @@
 | 20260427 | claw-code                       | 189k  | The repo is finally unlocked. enjoy the party!                            | [GitHub](https://github.com/ultraworkers/claw-code) |
 | 20260427 | OpenSpec                        | 46.3k | Spec-driven development (SDD) for AI coding assistants.                   | [GitHub](https://github.com/Fission-AI/OpenSpec) |
 | 20260720 | mattpocock-skill                | 178k  | Skills for Real Engineers. Straight from my .agents directory.            | [GitHub](https://github.com/mattpocock/skills) |
+| 20260808 |Understand-Anything              | 77.9k | Graphs that teach > graphs that impress.                                  | [GitHub](https://github.com/Egonex-AI/Understand-Anything) |
